@@ -105,8 +105,8 @@ render_docker = function(
   cache = paste0("--no-cache=", ifelse(cache, "false", "true"))
   docker_build_cmd = paste0(
     "docker build ", cache, " --rm=true ",
-    build_args, " -t=\"", image_name, "\" ",
-    file_dir(dockerfile_path))
+    build_args, " -t=\"", image_name, "\" \"",
+    file_dir(dockerfile_path), "\"")
 
   # docker run
   container_name = ifelse(

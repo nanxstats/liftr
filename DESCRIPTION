@@ -22,5 +22,7 @@ Imports:
     rmarkdown,
     rstudioapi,
     yaml
+Suggests:
+    testthat
 Encoding: UTF-8
 RoxygenNote: 7.3.1
